@@ -36,7 +36,7 @@ We investigate the hardware requirements for quantum teleportation in an interci
 
 | Event | Speaker | Affiliation | Venue | Date | Time | Link |
 |-|-|-|-|-|-|-|
-| Seminar | Sounak Kar | QuTech, TU Delft | Meeting Room, CQST, Vindhya (3rd level), IIIT Hyderabad | Wednesday, November 25, 2026 | 3:30 – 5:00pm |  TBA |
+| Seminar | Sounak Kar | QuTech, TU Delft | Meeting Room, CQST, Vindhya (3rd level), IIIT Hyderabad | Wednesday, November 25, 2026 | 3:30 – 5:00pm |  [YouTube](https://youtu.be/NBWy31Al7PE) |
 
 
 
